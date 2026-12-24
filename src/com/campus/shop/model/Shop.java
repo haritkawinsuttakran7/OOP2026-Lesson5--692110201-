@@ -43,11 +43,11 @@ public class Shop {
         }
     }
 
-    public String getName (String name) {
+    public String getName () {
         return name;
     }
 
-    public int getCount (int count) {
+    public int getCount () {
         return count;
     }
 

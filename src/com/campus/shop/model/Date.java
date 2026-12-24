@@ -16,15 +16,15 @@ public class Date {
         return day + "/" + month + "/" + year;
     }
 
-    public int getDay (int day) {
+    public int getDay () {
         return day;
     }
 
-    public int getMonth (int month) {
+    public int getMonth () {
         return month;
     }
 
-    public int getYear (int year) {
+    public int getYear () {
         return year;
     }
 }
