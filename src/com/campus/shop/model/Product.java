@@ -75,7 +75,7 @@ public class Product {
     }
 
     public void setPrice (double price) {
-        if (price > 0 && price <= 100000) {
+        if (PriceChecker.isValidPrice((price))) {
             this.price = price;
         }
     }
@@ -92,9 +92,9 @@ public class Product {
         }
     }
 
-    public boolean sell (int quatity) {
-        if (quatity > 0 && quatity <= stock) {
-            stock -= quatity;
+    public boolean sell (int quantity) {
+        if (quantity > 0 && quantity <= stock) {
+            stock -= quantity;
             return true;
         }
         return false;
@@ -108,4 +108,5 @@ public class Product {
         if (b.price < a.price) return b;
         return a;
     }
+
 }
