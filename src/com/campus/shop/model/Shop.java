@@ -1,9 +1,9 @@
 package com.campus.shop.model;
 
 public class Shop {
-    String name;
-    Product[] items;
-    int count;
+    private String name;
+    private Product[] items;
+    private int count;
 
     public Shop(String name) {
         this.name = name;
@@ -42,6 +42,15 @@ public class Shop {
             items[i].printInfo();
         }
     }
+
+    public String getName (String name) {
+        return name;
+    }
+
+    public int getCount (int count) {
+        return count;
+    }
+
 
     public void printSummary() {
         System.out.println("Shop: " + name + " (" + count + " products)");
